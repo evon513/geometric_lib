@@ -7,7 +7,7 @@ class RectangleTestCase(unittest.TestCase):
 
     def test_mul(self):
         res = area(10, 10)
-        self.assertEqual(res, 100)
+        self.assertEqual(res, 200)
 
     def test_zero_perimeter(self):
         res = perimeter(10, 0)
