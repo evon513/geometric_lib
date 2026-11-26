@@ -11,7 +11,7 @@ class RectangleTestCase(unittest.TestCase):
 
     def test_zero_perimeter(self):
         res = perimeter(10, 0)
-        self.assertEqual(res, 10)
+        self.assertEqual(res, 20)
 
     def test_perimeter(self):
         res = perimeter(120, 10)
@@ -29,7 +29,7 @@ def area(a, b):
             Возвращаемое значение:
                                   S (int): площадь прямоугольника
     """
-    return a * b * 2
+    return a * b
 
 def perimeter(a, b):
     """
