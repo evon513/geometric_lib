@@ -29,7 +29,7 @@ def area(a, b):
             Возвращаемое значение:
                                   S (int): площадь прямоугольника
     """
-    return a * b
+    return a * b * 2
 
 def perimeter(a, b):
     """
